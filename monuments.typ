@@ -1,7 +1,13 @@
-#align(center)[
-#title[Monuments]
-_Dedicated to all the people in history who dug a well from which others could drink from._
-]
+#let metadata = (
+  title: "Monuments",
+  author: "Tymoteusz Burak",
+  year: 2026,
+)
+
+#let story() = [
+  #align(center)[
+    _Dedicated to all the people in history who dug a well from which others could drink from._
+  ]
 
 There are monuments scattered across the Earth.
 
@@ -138,8 +144,6 @@ The students laughed at something he did not hear.
 Outside, he thought how the world continued to run on foundations laid by people who could not have known what it would become.
 He allowed himself not to resolve that feeling immediately, and walked on.
 
-#pagebreak()
-
 = Disclosure
 
 This piece was written primarily for its author.
@@ -153,3 +157,4 @@ The author is a flawed being, and so are the tools he used. At the time of writi
 The resulting work remains his responsibility, including its mistakes, omissions, and assumptions.
 
 Feel free to assess the story however you wish with this context in mind.
+]
