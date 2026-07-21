@@ -52,7 +52,7 @@ To say "I love you."
 
 A library stood several thousand kilometers from the nearest monument.
 It did not need to.
-Every text it contained was available through a communicator. Every proof, every theorem, every monument engraving, every failed hypothesis and unfinished manuscript could be retrieved in moments.
+Every text it contained was available at a whim. Every proof, every theorem, every monument engraving, every failed hypothesis and unfinished manuscript could be retrieved in moments at any place in the world.
 People came anyway.
 The scarcity had never been knowledge. Knowledge was abundant. Human attention remained stubbornly finite.
 The library offered nothing that could not be obtained elsewhere except the opportunity to sit with an idea for a while.
@@ -102,7 +102,7 @@ Thousands of communicators would be instantiated over the coming weeks.
 Each one indistinguishable in correctness.
 Each one distinct in use.
 
-He closed the work machine.
+His tasks for the day were done.
 The library light had shifted slightly while he worked.
 The clock on the wall said it's late afternoon.
 
@@ -119,10 +119,20 @@ He could not determine whether it was a modification of use, or a modification o
 That was not his job. He understood that nothing about it was outside specification.
 But he was no longer certain whether specification was a sufficient word for everything that could still be constructed within it.
 
-A notification appeared on his communicator.
+The engineer remembered reading about painters from centuries past.
+Some had traveled across continents for rare pigments. Lapis lazuli crossed mountains and oceans to become a shade of blue on a single piece of canvas.
+No painter in history ever held every pigment that humanity had discovered, let alone every pigment that could one day exist. They worked with what their hands could reach, what their communities could provide, and what their time allowed.
+The absence of a color never prevented someone from trying to show something that had never been seen before.
+Perhaps the same was true of everything else.
+Humanity created not because all possibilities lay open, but because there were limits within which imagination found form
+The question was not whether the monuments allowed creativity.
+They clearly did.
+The question was whether some creations required a foundation that had not yet been imagined.
+
+A notification on his communicator dragged him out of his ponders.
 A simple message.
 
-“are we still on for that new theatre play today?”
+“are we still on for that theatre play today?”
 
 He stared at it longer than necessary.
 Then re-read it once.
